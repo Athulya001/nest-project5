@@ -1,0 +1,24 @@
+
+<table class="table">
+    
+  <thead>
+    <tr>
+      <th scope="col">id</th>
+      <th scope="col">name</th>
+      <th scope="col">username</th>
+      <th scope="col">email</th>
+    
+    </tr>
+  </thead>
+  @for(item of customerlist; track item.id){
+  <tbody>
+    <tr>
+      <th scope="row">{{item.id}}</th>
+      <td>{{item.name}}</td>
+      <td>{{item.username}}</td>
+      <td>{{item.email}}</td>
+    </tr>
+    
+  </tbody>
+}
+</table>

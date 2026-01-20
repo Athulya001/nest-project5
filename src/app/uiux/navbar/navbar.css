@@ -1,0 +1,28 @@
+.nav {
+  display: flex;
+  gap: 24px;
+  padding: 14px 40px;
+  background-color: #0f172a; /* dark navy */
+  align-items: center;
+}
+
+.nav-link {
+  color: #e5e7eb; /* light gray */
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  background-color: #1e293b;
+  color: #ffffff;
+}
+
+/* Active link highlight */
+.nav-link.active {
+  background-color: #2563eb;
+  color: #ffffff;
+}

@@ -1,0 +1,55 @@
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 30px;
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Table Head */
+.table thead {
+  background-color: #0f172a;
+  color: #ffffff;
+}
+
+.table th {
+  padding: 14px;
+  text-align: left;
+  font-size: 15px;
+  text-transform: capitalize;
+}
+
+/* Table Body */
+.table td {
+  padding: 14px;
+  font-size: 14px;
+  color: #1f2933;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Row hover effect */
+.table tbody tr:hover {
+  background-color: #f1f5f9;
+  transition: background-color 0.3s ease;
+}
+
+/* ID column bold */
+.table th[scope="row"] {
+  font-weight: 600;
+  color: #2563eb;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .table {
+    font-size: 13px;
+  }
+
+  .table th,
+  .table td {
+    padding: 10px;
+  }
+}
